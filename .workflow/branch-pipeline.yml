@@ -46,3 +46,36 @@ stages:
         version: 1.0.0.0
         autoIncrement: true
         strategy: {}
+      - step: deploy@agent
+        name: deploy_agent
+        displayName: 主机部署
+        hostGroupID:
+          ID: tcm
+          hostID:
+            - e50a19d9-55f3-4712-817a-98661695d26b
+        deployArtifact:
+          - source: build
+            name: output
+            target: ~/gitee_go/deploy
+            dependArtifact: output
+        script:
+          - '#!/bin/bash'
+          - ''
+          - '# 设置应用的目标路径'
+          - DEPLOY_DIR="/home/boke-vitepress"
+          - ''
+          - '# 解压制品包到指定目录'
+          - echo "开始解压制品包到 $DEPLOY_DIR"
+          - mkdir -p $DEPLOY_DIR
+          - tar zxvf ~/gitee_go/deploy/output.tar.gz -C $DEPLOY_DIR
+          - ''
+          - '# 执行部署脚本'
+          - echo "开始执行部署脚本"
+          - sh $DEPLOY_DIR/deploy.sh restart
+          - ''
+          - echo "部署完成"
+          - ''
+        notify: []
+        strategy:
+          retry: '0'
+        dependsOn: publish_release_artifacts
