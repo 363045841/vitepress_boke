@@ -30,10 +30,11 @@ stages:
         artifacts:
           - name: BUILD_ARTIFACT
             path:
-              - ./dist
+              - ./dist/**
         caches:
           - ~/.pnpm-store
           - ~/.npm
+          - ~/.node_modules
         strategy: {}
       - step: publish@general_artifacts
         name: publish_general_artifacts
