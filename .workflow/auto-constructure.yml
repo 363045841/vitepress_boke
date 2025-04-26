@@ -1,0 +1,37 @@
+version: '1.0'
+name: pipeline-20250426
+displayName: pipeline-20250426
+triggers:
+  trigger: auto
+  push:
+    branches:
+      prefix:
+        - ''
+stages:
+  - name: stage-02ac12ae
+    displayName: 未命名
+    strategy: naturally
+    trigger: auto
+    executor: []
+    steps:
+      - step: build@nodejs
+        name: build_nodejs
+        displayName: Nodejs 构建
+        nodeVersion: 21.5.0
+        commands:
+          - npm install -g pnpm
+          - '# 设置NPM源，提升安装速度'
+          - pnpm config set registry https://registry.npmmirror.com
+          - ''
+          - '# 执行编译命令'
+          - pnpm install && pnpm run docs:build
+        artifacts:
+          - name: BUILD_ARTIFACT
+            path:
+              - ./dist
+        caches:
+          - ~/.npm
+          - ~/.yarn
+        notify: []
+        strategy:
+          retry: '0'
