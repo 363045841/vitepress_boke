@@ -20,11 +20,12 @@ stages:
         displayName: Nodejs 构建
         nodeVersion: 20.10.0
         commands:
+          - npm config set registry https://registry.npmmirror.com
           - npm install -g pnpm
           - pnpm config set registry https://registry.npmmirror.com
           - pnpm install
           - rm -rf ./dist
-          - pnpm exec node genSidebar.js
+          - node genSidebar.js
           - pnpm run docs:build
         artifacts:
           - name: BUILD_ARTIFACT
