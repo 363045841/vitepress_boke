@@ -1,0 +1,295 @@
+{
+  "components": [
+    {
+      "id": "7d5054b8-f484-49e7-a74b-bc5e36716efd",
+      "type": "multi",
+      "titleAlign": "center",
+      "tabTitle": "",
+      "maxWidthRatio": -1,
+      "showBorder": true,
+      "showShadow": false,
+      "createAt": "2024-05-17T04:58:27.727Z",
+      "updateAt": "2024-05-17T04:58:27.727Z",
+      "components": [
+        {
+          "componentId": "8f0ad6ca-804b-46a5-97af-7be5f6f4d107"
+        },
+        {
+          "componentId": "5635b4f9-47da-439a-bd55-40787a5a1aa1"
+        },
+        {
+          "componentId": "3b0ea2a5-e312-4317-beae-27cb341e3464"
+        }
+      ],
+      "layoutType": "column"
+    },
+    {
+      "id": "8f0ad6ca-804b-46a5-97af-7be5f6f4d107",
+      "type": "count",
+      "titleAlign": "center",
+      "tabTitle": "",
+      "maxWidthRatio": -1,
+      "showBorder": true,
+      "showShadow": false,
+      "createAt": "2024-05-17T04:59:06.238Z",
+      "updateAt": "2024-05-17T04:59:06.238Z",
+      "contentPrefix": "",
+      "contentSuffix": "篇",
+      "countType": "number",
+      "query": {
+        "valueType": "query",
+        "value": 100,
+        "filter": {
+          "id": "c5722316-fa93-49dd-b146-b7185b52aeda",
+          "type": "group",
+          "operator": "and",
+          "conditions": [
+            {
+              "id": "f6d66409-8fd7-4991-921c-5c80770c301e",
+              "type": "filter",
+              "operator": "not_contains",
+              "property": "${file.path}",
+              "value": "resource/components",
+              "conditions": []
+            },
+            {
+              "id": "1085e3f4-b44b-4d82-b943-0bc16f21b90c",
+              "type": "filter",
+              "operator": "not_contains",
+              "property": "${file.path}",
+              "value": "resource/template",
+              "conditions": []
+            },
+            {
+              "id": "c4400f6d-67a4-47c6-9006-e15c22f1b394",
+              "type": "filter",
+              "operator": "not_contains",
+              "property": "${file.path}",
+              "value": "space",
+              "conditions": []
+            },
+            {
+              "id": "a5bc05b0-e43e-4234-b974-2887b955750c",
+              "type": "filter",
+              "operator": "contains",
+              "property": "${file.path}",
+              "value": "/",
+              "conditions": []
+            }
+          ]
+        }
+      },
+      "totalQuery": {
+        "valueType": "constant",
+        "value": 100,
+        "filter": {
+          "id": "7d36b5ef-143c-48ba-a788-5a6d4c57bcad",
+          "type": "group",
+          "operator": "and",
+          "conditions": []
+        }
+      },
+      "title": "总计"
+    },
+    {
+      "id": "5635b4f9-47da-439a-bd55-40787a5a1aa1",
+      "type": "count",
+      "titleAlign": "center",
+      "tabTitle": "",
+      "maxWidthRatio": -1,
+      "showBorder": true,
+      "showShadow": false,
+      "createAt": "2024-05-17T04:59:23.459Z",
+      "updateAt": "2024-05-17T04:59:23.459Z",
+      "contentPrefix": "",
+      "contentSuffix": "篇",
+      "countType": "number",
+      "query": {
+        "valueType": "totalRecords",
+        "value": 100,
+        "filter": {
+          "id": "c5722316-fa93-49dd-b146-b7185b52aeda",
+          "type": "group",
+          "operator": "and",
+          "conditions": [
+            {
+              "id": "f9b74570-c181-47ee-9e9e-4ff677d66fe1",
+              "type": "filter",
+              "operator": "time_after",
+              "property": "${file.mtime}",
+              "value": {
+                "type": "$startOfYear",
+                "unit": "day",
+                "direction": "before",
+                "value": null
+              },
+              "conditions": []
+            },
+            {
+              "id": "04d3ec92-79e7-456b-9839-0de15e322728",
+              "type": "filter",
+              "operator": "time_before",
+              "property": "${file.mtime}",
+              "value": {
+                "type": "$endOfYear",
+                "unit": "day",
+                "direction": "before",
+                "value": null
+              },
+              "conditions": []
+            },
+            {
+              "id": "1c131b31-811c-4efc-8b35-22207d6bfea3",
+              "type": "filter",
+              "operator": "not_contains",
+              "property": "${file.tags}",
+              "value": "#journal",
+              "conditions": []
+            },
+            {
+              "id": "3e217eab-516e-4855-b0d1-38a1d2ae71ad",
+              "type": "filter",
+              "operator": "not_contains",
+              "property": "${file.tags}",
+              "value": "#inbox",
+              "conditions": []
+            },
+            {
+              "id": "3e0a9a84-70eb-4cb2-8d81-eec978d28744",
+              "type": "filter",
+              "operator": "not_contains",
+              "property": "${file.tags}",
+              "value": "#resource",
+              "conditions": []
+            },
+            {
+              "id": "45b2ad2c-e160-4c26-b7c3-f485111d9f28",
+              "type": "filter",
+              "operator": "not_contains",
+              "property": "${file.tags}",
+              "value": "#project",
+              "conditions": []
+            },
+            {
+              "id": "6870731b-89b0-4171-b249-6ce5b6a0817e",
+              "type": "filter",
+              "operator": "not_contains",
+              "property": "${file.tags}",
+              "value": "#area",
+              "conditions": []
+            },
+            {
+              "id": "2e077b8f-99b7-4625-a503-9836d780ea63",
+              "type": "filter",
+              "operator": "not_contains",
+              "property": "${file.tags}",
+              "value": "#工作",
+              "conditions": []
+            },
+            {
+              "id": "e33589b8-1081-43c3-8dee-e9dddd100515",
+              "type": "filter",
+              "operator": "contains",
+              "property": "${file.path}",
+              "value": "/",
+              "conditions": []
+            }
+          ]
+        }
+      },
+      "totalQuery": {
+        "valueType": "constant",
+        "value": 100,
+        "filter": {
+          "id": "7d36b5ef-143c-48ba-a788-5a6d4c57bcad",
+          "type": "group",
+          "operator": "and",
+          "conditions": []
+        }
+      },
+      "title": "今年"
+    },
+    {
+      "id": "3b0ea2a5-e312-4317-beae-27cb341e3464",
+      "type": "count",
+      "titleAlign": "center",
+      "tabTitle": "",
+      "maxWidthRatio": -1,
+      "showBorder": true,
+      "showShadow": false,
+      "createAt": "2024-05-17T05:08:33.822Z",
+      "updateAt": "2024-05-17T05:08:33.822Z",
+      "contentPrefix": "",
+      "contentSuffix": "篇",
+      "countType": "number",
+      "query": {
+        "valueType": "totalRecords",
+        "value": 100,
+        "filter": {
+          "id": "c5722316-fa93-49dd-b146-b7185b52aeda",
+          "type": "group",
+          "operator": "and",
+          "conditions": [
+            {
+              "id": "1eed489f-b3cf-4484-a26e-c8933c8a5c15",
+              "type": "filter",
+              "operator": "time_after",
+              "property": "${file.mtime}",
+              "value": {
+                "type": "$startOfMonth",
+                "unit": "day",
+                "direction": "before",
+                "value": null
+              },
+              "conditions": []
+            },
+            {
+              "id": "66c8a510-e2b2-47c7-a435-03cfb3b021ab",
+              "type": "filter",
+              "operator": "not_contains",
+              "property": "${file.path}",
+              "value": "resource/components",
+              "conditions": []
+            },
+            {
+              "id": "f1af0f5b-cbad-4d30-be3c-7f55e49fdf73",
+              "type": "filter",
+              "operator": "not_contains",
+              "property": "${file.path}",
+              "value": "resource/template",
+              "conditions": []
+            },
+            {
+              "id": "6fb485e0-c7d8-4b4a-ad96-4843ec6fdeba",
+              "type": "filter",
+              "operator": "not_contains",
+              "property": "${file.path}",
+              "value": "space",
+              "conditions": []
+            },
+            {
+              "id": "1d221355-c665-4ebb-b995-2d1eacb89087",
+              "type": "filter",
+              "operator": "contains",
+              "property": "${file.path}",
+              "value": "/",
+              "conditions": []
+            }
+          ]
+        }
+      },
+      "totalQuery": {
+        "valueType": "constant",
+        "value": 100,
+        "filter": {
+          "id": "7d36b5ef-143c-48ba-a788-5a6d4c57bcad",
+          "type": "group",
+          "operator": "and",
+          "conditions": []
+        }
+      },
+      "title": "本月"
+    }
+  ],
+  "rootComponentId": "7d5054b8-f484-49e7-a74b-bc5e36716efd"
+}

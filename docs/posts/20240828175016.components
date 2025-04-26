@@ -1,0 +1,67 @@
+{
+  "components": [
+    {
+      "id": "4b45070f-f2dc-4b9c-b57b-2e4339d32c55",
+      "type": "multi",
+      "titleAlign": "center",
+      "tabTitle": "",
+      "maxWidthRatio": -1,
+      "showBorder": true,
+      "showShadow": false,
+      "createAt": "2024-08-28T09:50:17.620Z",
+      "updateAt": "2024-08-28T09:50:17.620Z",
+      "components": [
+        {
+          "componentId": "b918a285-4fdc-4af1-baf0-2acb791c0de2",
+          "widthRatio": 21.169354838709673
+        },
+        {
+          "componentId": "9ff14e5d-5695-495f-bf0a-3f2cdeb9a30f",
+          "widthRatio": 78.83064516129032
+        }
+      ],
+      "layoutType": "column"
+    },
+    {
+      "id": "9ff14e5d-5695-495f-bf0a-3f2cdeb9a30f",
+      "type": "dateProgress",
+      "titleAlign": "center",
+      "tabTitle": "",
+      "maxWidthRatio": -1,
+      "showBorder": false,
+      "showShadow": false,
+      "createAt": "2024-08-28T09:50:59.963Z",
+      "updateAt": "2024-08-28T09:50:59.963Z",
+      "showDateIndicator": true,
+      "showProgressIndicator": true,
+      "startDateTimeType": "$specifiedDateTime",
+      "endDateTimeType": "$specifiedDateTime",
+      "uiType": "bar",
+      "title": "开学前Vue",
+      "startDateTime": "2024-08-28 17:51:34",
+      "endDateTime": "2024-09-04 17:51:40"
+    },
+    {
+      "id": "b918a285-4fdc-4af1-baf0-2acb791c0de2",
+      "type": "dailyCheck",
+      "titleAlign": "center",
+      "tabTitle": "",
+      "maxWidthRatio": -1,
+      "showBorder": true,
+      "showShadow": true,
+      "createAt": "2024-08-28T09:51:57.047Z",
+      "updateAt": "2024-08-28T09:51:57.047Z",
+      "tasks": [
+        {
+          "id": "01767158-d28a-450b-b0ea-aad781c1ac0d",
+          "name": "Vue",
+          "options": {}
+        }
+      ],
+      "dataRecordType": "journalProperty",
+      "folder": "components/daily-check",
+      "title": ""
+    }
+  ],
+  "rootComponentId": "4b45070f-f2dc-4b9c-b57b-2e4339d32c55"
+}

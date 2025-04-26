@@ -1,0 +1,37 @@
+{
+  "components": [
+    {
+      "id": "77f81774-fd41-41aa-88f2-547fea56a3ef",
+      "type": "multi",
+      "titleAlign": "center",
+      "tabTitle": "",
+      "maxWidthRatio": -1,
+      "showBorder": true,
+      "showShadow": false,
+      "createAt": "2024-08-31T02:16:00.906Z",
+      "updateAt": "2024-08-31T02:16:00.911Z",
+      "components": [
+        {
+          "componentId": "9086f9c0-f49a-4479-8482-ac8f6a23f610"
+        }
+      ],
+      "layoutType": "column"
+    },
+    {
+      "id": "9086f9c0-f49a-4479-8482-ac8f6a23f610",
+      "type": "dataview",
+      "titleAlign": "center",
+      "tabTitle": "",
+      "maxWidthRatio": -1,
+      "showBorder": true,
+      "showShadow": false,
+      "createAt": "2024-08-31T02:16:12.643Z",
+      "updateAt": "2024-08-31T02:16:12.643Z",
+      "query": "<script src=\"https://cdn.jsdelivr.net/npm/chart.js\"></script>\n// 引入 Chart.js 库\nconst chartDiv = this.container.createEl(\"div\");\nchartDiv.style.width = \"100%\";\nchartDiv.style.height = \"400px\";\n\n// 获取所有今天创建的笔记\nconst todayNotes = dv.pages()\n    .where(p => p.file.day && p.file.day == dv.date(\"today\"));\n\n// 准备数据\nlet dates = [];\nlet wordCounts = [];\nfor (let note of todayNotes) {\n    const content = note.file.content;\n    const wordCount = content.split(/\\s+/).filter(word => word.length > 0).length;\n    dates.push(note.file.name);\n    wordCounts.push(wordCount);\n}\n\n// 创建柱形图\nnew Chart(chartDiv, {\n    type: 'bar',\n    data: {\n        labels: dates,\n        datasets: [{\n            label: 'Word Count',\n            data: wordCounts,\n            backgroundColor: 'rgba(75, 192, 192, 0.2)',\n            borderColor: 'rgba(75, 192, 192, 1)',\n            borderWidth: 1\n        }]\n    },\n    options: {\n        scales: {\n            y: {\n                beginAtZero: true\n            }\n        }\n    }\n});\n",
+      "queryType": "dataviewjs",
+      "maxHeight": 300,
+      "dynamicParamComponents": []
+    }
+  ],
+  "rootComponentId": "77f81774-fd41-41aa-88f2-547fea56a3ef"
+}
