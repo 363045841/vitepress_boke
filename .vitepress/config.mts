@@ -6,6 +6,7 @@ export default defineConfig({
   title: "363045841的博客",
   lang: "zh-CN",
   outDir: './dist',
+  base: '/boke/',
   markdown: {
     math: true
   },
