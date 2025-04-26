@@ -30,7 +30,9 @@ stages:
         artifacts:
           - name: BUILD_ARTIFACT
             path:
-              - ./dist
+              - ./dist/**
+        caches:
+          - ~/.pnpm-store
         strategy: {}
       - step: publish@general_artifacts
         name: publish_general_artifacts
@@ -39,6 +41,16 @@ stages:
         artifactName: output
         strategy: {}
         dependsOn: build_nodejs
+      - step: publish@release_artifacts
+        name: publish_release_artifacts
+        displayName: 发布
+        dependArtifact: output
+        version: 2.0.0.0
+        autoIncrement: true
+        notify: []
+        strategy:
+          retry: '0'
+        dependsOn: publish_general_artifacts
   - name: release
     displayName: 发布
     strategy: naturally
@@ -52,13 +64,15 @@ stages:
           hostID:
             - e50a19d9-55f3-4712-817a-98661695d26b
         deployArtifact:
-          - source: build
+          - source: artifact
             name: output
             target: ~/gitee_go/deploy
-            dependArtifact: BUILD_ARTIFACT
+            artifactRepository: release
+            artifactName: output
+            artifactVersion: latest
         script:
           - '# 设置应用的目标路径'
-          - DEPLOY_DIR="/home/boke-vitepress"
+          - DEPLOY_DIR="/home/tcm-vuejs/boke"
           - ''
           - '# 清空目标目录'
           - echo "清空目录 $DEPLOY_DIR"
@@ -68,14 +82,6 @@ stages:
           - '# 解压制品包到指定目录'
           - echo "开始解压制品包到 $DEPLOY_DIR"
           - tar zxvf ~/gitee_go/deploy/output.tar.gz -C "$DEPLOY_DIR" --strip-components=1
-        notify: []
-        strategy:
-          retry: '0'
-      - step: publish@general_artifacts
-        name: publish_general_artifacts
-        displayName: 上传制品
-        dependArtifact: BUILD_ARTIFACT
-        artifactName: output
         notify: []
         strategy:
           retry: '0'
