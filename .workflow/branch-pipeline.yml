@@ -73,7 +73,7 @@ stages:
             artifactVersion: latest
         script:
           - '# 设置应用的目标路径'
-          - DEPLOY_DIR="/home/boke-vitepress"
+          - DEPLOY_DIR="/home/tcm-vuejs/boke"
           - ''
           - '# 清空目标目录'
           - echo "清空目录 $DEPLOY_DIR"
