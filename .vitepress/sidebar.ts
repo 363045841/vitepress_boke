@@ -1105,10 +1105,6 @@ const sidebar: DefaultTheme.Sidebar = [
         "link": "/docs/posts/Home"
       },
       {
-        "text": "README 1",
-        "link": "/docs/posts/README 1"
-      },
-      {
         "text": "world",
         "link": "/docs/posts/world"
       }
