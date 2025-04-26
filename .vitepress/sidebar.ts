@@ -118,6 +118,16 @@ const sidebar: DefaultTheme.Sidebar = [
         ]
       },
       {
+        "text": "测试",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "你好",
+            "link": "/docs/posts/测试/你好"
+          }
+        ]
+      },
+      {
         "text": "范式",
         "collapsed": true,
         "items": [
