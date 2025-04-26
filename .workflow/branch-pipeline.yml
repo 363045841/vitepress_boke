@@ -39,13 +39,6 @@ stages:
     strategy: naturally
     trigger: auto
     steps:
-      - step: publish@release_artifacts
-        name: publish_release_artifacts
-        displayName: 发布
-        dependArtifact: output
-        version: 1.0.0.0
-        autoIncrement: true
-        strategy: {}
       - step: deploy@agent
         name: deploy_agent
         displayName: 主机部署
@@ -57,7 +50,7 @@ stages:
           - source: build
             name: output
             target: ~/gitee_go/deploy
-            dependArtifact: output
+            dependArtifact: BUILD_ARTIFACT
         script:
           - '#!/bin/bash'
           - ''
@@ -78,4 +71,3 @@ stages:
         notify: []
         strategy:
           retry: '0'
-        dependsOn: publish_release_artifacts
