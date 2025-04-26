@@ -21,7 +21,7 @@ stages:
         nodeVersion: 20.10.0
         commands:
           - npm config set registry https://registry.npmmirror.com
-          - npm install && rm -rf ./dist && npm run build
+          - npm install && rm -rf ./dist && npm run docs:build
         artifacts:
           - name: BUILD_ARTIFACT
             path:
@@ -32,6 +32,7 @@ stages:
         displayName: 上传制品
         dependArtifact: BUILD_ARTIFACT
         artifactName: output
+        strategy: {}
         dependsOn: build_nodejs
   - name: release
     displayName: 发布
@@ -44,3 +45,4 @@ stages:
         dependArtifact: output
         version: 1.0.0.0
         autoIncrement: true
+        strategy: {}
