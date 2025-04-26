@@ -5,7 +5,7 @@ import sidebar from './sidebar'
 export default defineConfig({
   title: "363045841的博客",
   lang: "zh-CN",
-
+  outDir: './dist',
   markdown: {
     math: true
   },
