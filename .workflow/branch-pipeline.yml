@@ -21,7 +21,9 @@ stages:
         nodeVersion: 20.10.0
         commands:
           - npm config set registry https://registry.npmmirror.com
-          - npm install && rm -rf ./dist && npm run docs:build
+          - npm install && rm -rf ./dist
+          - node .\genSidebar.js
+          - npm run docs:build
         artifacts:
           - name: BUILD_ARTIFACT
             path:
@@ -52,22 +54,25 @@ stages:
             target: ~/gitee_go/deploy
             dependArtifact: BUILD_ARTIFACT
         script:
-          - '#!/bin/bash'
-          - ''
           - '# 设置应用的目标路径'
           - DEPLOY_DIR="/home/boke-vitepress"
           - ''
+          - '# 清空目标目录'
+          - echo "清空目录 $DEPLOY_DIR"
+          - mkdir -p "$DEPLOY_DIR"
+          - rm -rf "$DEPLOY_DIR"/*
+          - ''
           - '# 解压制品包到指定目录'
           - echo "开始解压制品包到 $DEPLOY_DIR"
-          - mkdir -p $DEPLOY_DIR
-          - tar zxvf ~/gitee_go/deploy/output.tar.gz -C $DEPLOY_DIR
-          - ''
-          - '# 执行部署脚本'
-          - echo "开始执行部署脚本"
-          - sh $DEPLOY_DIR/deploy.sh restart
-          - ''
-          - echo "部署完成"
-          - ''
+          - tar zxvf ~/gitee_go/deploy/output.tar.gz -C "$DEPLOY_DIR" --strip-components=1
+        notify: []
+        strategy:
+          retry: '0'
+      - step: publish@general_artifacts
+        name: publish_general_artifacts
+        displayName: 上传制品
+        dependArtifact: BUILD_ARTIFACT
+        artifactName: output
         notify: []
         strategy:
           retry: '0'
