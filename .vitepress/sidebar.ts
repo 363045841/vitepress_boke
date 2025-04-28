@@ -6,6 +6,174 @@ const sidebar: DefaultTheme.Sidebar = [
     "collapsed": false,
     "items": [
       {
+        "text": ".obsidian",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "plugins",
+            "collapsed": true,
+            "items": [
+              {
+                "text": "better-word-count",
+                "collapsed": true,
+                "items": []
+              },
+              {
+                "text": "calendar",
+                "collapsed": true,
+                "items": []
+              },
+              {
+                "text": "cmdr",
+                "collapsed": true,
+                "items": []
+              },
+              {
+                "text": "commender",
+                "collapsed": true,
+                "items": []
+              },
+              {
+                "text": "compnents",
+                "collapsed": true,
+                "items": []
+              },
+              {
+                "text": "contribution-graph",
+                "collapsed": true,
+                "items": []
+              },
+              {
+                "text": "custom-frames",
+                "collapsed": true,
+                "items": []
+              },
+              {
+                "text": "dataview",
+                "collapsed": true,
+                "items": []
+              },
+              {
+                "text": "dist",
+                "collapsed": true,
+                "items": []
+              },
+              {
+                "text": "easy-typing-obsidian",
+                "collapsed": true,
+                "items": []
+              },
+              {
+                "text": "easy-typing-obsidian-5.1.15",
+                "collapsed": true,
+                "items": []
+              },
+              {
+                "text": "editing",
+                "collapsed": true,
+                "items": []
+              },
+              {
+                "text": "editing-toolbar",
+                "collapsed": true,
+                "items": []
+              },
+              {
+                "text": "floating-toc",
+                "collapsed": true,
+                "items": []
+              },
+              {
+                "text": "homepage",
+                "collapsed": true,
+                "items": []
+              },
+              {
+                "text": "obsidian-charts",
+                "collapsed": true,
+                "items": []
+              },
+              {
+                "text": "obsidian-contribution-graph-0.9.0",
+                "collapsed": true,
+                "items": []
+              },
+              {
+                "text": "obsidian-custom-frames",
+                "collapsed": true,
+                "items": []
+              },
+              {
+                "text": "obsidian-hover-editor",
+                "collapsed": true,
+                "items": []
+              },
+              {
+                "text": "obsidian-image-auto-upload-plugin",
+                "collapsed": true,
+                "items": []
+              },
+              {
+                "text": "obsidian-quiet-outline",
+                "collapsed": true,
+                "items": []
+              },
+              {
+                "text": "obsidian-style-settings",
+                "collapsed": true,
+                "items": []
+              },
+              {
+                "text": "obsidian-vscode-editor",
+                "collapsed": true,
+                "items": []
+              },
+              {
+                "text": "remotely-save",
+                "collapsed": true,
+                "items": []
+              }
+            ]
+          },
+          {
+            "text": "snippets",
+            "collapsed": true,
+            "items": []
+          },
+          {
+            "text": "themes",
+            "collapsed": true,
+            "items": [
+              {
+                "text": "Atom",
+                "collapsed": true,
+                "items": []
+              },
+              {
+                "text": "Blue Topaz",
+                "collapsed": true,
+                "items": []
+              },
+              {
+                "text": "Border",
+                "collapsed": true,
+                "items": []
+              },
+              {
+                "text": "Minimal",
+                "collapsed": true,
+                "items": []
+              },
+              {
+                "text": "Typewriter",
+                "collapsed": true,
+                "items": []
+              }
+            ]
+          }
+        ]
+      },
+      {
         "text": "博客&题解",
         "collapsed": true,
         "items": [
@@ -721,6 +889,16 @@ const sidebar: DefaultTheme.Sidebar = [
           {
             "text": "Dijkstra",
             "link": "/docs/posts/算法/Dijkstra"
+          }
+        ]
+      },
+      {
+        "text": "运维&网安",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "记一次redis主从复制攻击",
+            "link": "/docs/posts/运维&网安/记一次redis主从复制攻击"
           }
         ]
       },
