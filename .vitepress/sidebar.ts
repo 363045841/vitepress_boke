@@ -6,174 +6,6 @@ const sidebar: DefaultTheme.Sidebar = [
     "collapsed": false,
     "items": [
       {
-        "text": ".obsidian",
-        "collapsed": true,
-        "items": [
-          {
-            "text": "plugins",
-            "collapsed": true,
-            "items": [
-              {
-                "text": "better-word-count",
-                "collapsed": true,
-                "items": []
-              },
-              {
-                "text": "calendar",
-                "collapsed": true,
-                "items": []
-              },
-              {
-                "text": "cmdr",
-                "collapsed": true,
-                "items": []
-              },
-              {
-                "text": "commender",
-                "collapsed": true,
-                "items": []
-              },
-              {
-                "text": "compnents",
-                "collapsed": true,
-                "items": []
-              },
-              {
-                "text": "contribution-graph",
-                "collapsed": true,
-                "items": []
-              },
-              {
-                "text": "custom-frames",
-                "collapsed": true,
-                "items": []
-              },
-              {
-                "text": "dataview",
-                "collapsed": true,
-                "items": []
-              },
-              {
-                "text": "dist",
-                "collapsed": true,
-                "items": []
-              },
-              {
-                "text": "easy-typing-obsidian",
-                "collapsed": true,
-                "items": []
-              },
-              {
-                "text": "easy-typing-obsidian-5.1.15",
-                "collapsed": true,
-                "items": []
-              },
-              {
-                "text": "editing",
-                "collapsed": true,
-                "items": []
-              },
-              {
-                "text": "editing-toolbar",
-                "collapsed": true,
-                "items": []
-              },
-              {
-                "text": "floating-toc",
-                "collapsed": true,
-                "items": []
-              },
-              {
-                "text": "homepage",
-                "collapsed": true,
-                "items": []
-              },
-              {
-                "text": "obsidian-charts",
-                "collapsed": true,
-                "items": []
-              },
-              {
-                "text": "obsidian-contribution-graph-0.9.0",
-                "collapsed": true,
-                "items": []
-              },
-              {
-                "text": "obsidian-custom-frames",
-                "collapsed": true,
-                "items": []
-              },
-              {
-                "text": "obsidian-hover-editor",
-                "collapsed": true,
-                "items": []
-              },
-              {
-                "text": "obsidian-image-auto-upload-plugin",
-                "collapsed": true,
-                "items": []
-              },
-              {
-                "text": "obsidian-quiet-outline",
-                "collapsed": true,
-                "items": []
-              },
-              {
-                "text": "obsidian-style-settings",
-                "collapsed": true,
-                "items": []
-              },
-              {
-                "text": "obsidian-vscode-editor",
-                "collapsed": true,
-                "items": []
-              },
-              {
-                "text": "remotely-save",
-                "collapsed": true,
-                "items": []
-              }
-            ]
-          },
-          {
-            "text": "snippets",
-            "collapsed": true,
-            "items": []
-          },
-          {
-            "text": "themes",
-            "collapsed": true,
-            "items": [
-              {
-                "text": "Atom",
-                "collapsed": true,
-                "items": []
-              },
-              {
-                "text": "Blue Topaz",
-                "collapsed": true,
-                "items": []
-              },
-              {
-                "text": "Border",
-                "collapsed": true,
-                "items": []
-              },
-              {
-                "text": "Minimal",
-                "collapsed": true,
-                "items": []
-              },
-              {
-                "text": "Typewriter",
-                "collapsed": true,
-                "items": []
-              }
-            ]
-          }
-        ]
-      },
-      {
         "text": "博客&题解",
         "collapsed": true,
         "items": [
@@ -302,6 +134,20 @@ const sidebar: DefaultTheme.Sidebar = [
           {
             "text": "响应式编程与RxJS",
             "link": "/docs/posts/范式/响应式编程与RxJS"
+          }
+        ]
+      },
+      {
+        "text": "分布式",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "数据迁移",
+            "link": "/docs/posts/分布式/数据迁移"
+          },
+          {
+            "text": "mermaid-examples",
+            "link": "/docs/posts/分布式/mermaid-examples"
           }
         ]
       },
