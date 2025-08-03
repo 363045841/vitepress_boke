@@ -1,5 +1,6 @@
 import { defineConfig } from "vitepress";
 import sidebar from "./sidebar";
+import { vitepressPluginLegend } from 'vitepress-plugin-legend'
 
 export default defineConfig({
   title: "363045841的博客",
@@ -8,12 +9,28 @@ export default defineConfig({
   base: "/boke/",
   markdown: {
     math: true,
+    theme: {
+      light: 'github-light',
+      dark: 'github-dark'
+    },
+    config(md) {
+      vitepressPluginLegend(md, {
+        mermaid: true,
+        markmap: true
+      })
+    }
+  },
+  vite: {
+    optimizeDeps: {
+      include: ['mermaid']
+    }
   },
 
   themeConfig: {
     nav: [
       { text: "Home", link: "/" },
       { text: "Examples", link: "/markdown-examples" },
+      { text: "Mermaid", link: "/mermaid-examples" },
     ],
     sidebar: sidebar,
     socialLinks: [

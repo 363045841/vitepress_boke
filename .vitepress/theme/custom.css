@@ -1,0 +1,25 @@
+/* 限制 Mermaid 图表的最大高度并添加滚动条 */
+.mermaid {
+  max-height: 500px;
+  overflow: auto;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+  margin: 16px 0;
+}
+
+/* 限制 Markmap 脑图的最大高度并添加滚动条 */
+.vp-markmap-container {
+  max-height: 500px;
+  overflow: auto;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+  margin: 16px 0;
+}
+
+/* 暗色主题适配 */
+html.dark .mermaid-container,
+html.dark .vp-markmap-container {
+  border-color: #444;
+}
