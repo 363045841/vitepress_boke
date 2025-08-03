@@ -21,7 +21,7 @@ export default defineConfig({
     ],
     outline: {
       level: [3, 4], // 生成哪些级别的标题（比如 H2 和 H3）
-      label: "文章s目录", // 目录区域的标题
+      label: "文章目录", // 目录区域的标题
     },
   },
 });
