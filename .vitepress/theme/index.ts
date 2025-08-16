@@ -13,6 +13,7 @@ import * as directives from 'vuetify/directives'
 import 'vuetify/styles'
 import '@mdi/font/css/materialdesignicons.css' // 图标字体
 
+
 const vuetify = createVuetify({
   components,
   directives,

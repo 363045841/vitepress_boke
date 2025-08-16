@@ -24,6 +24,9 @@ export default defineConfig({
     optimizeDeps: {
       include: ["mermaid"],
     },
+    ssr: {
+      noExternal: ['vuetify']
+    }
   },
 
   themeConfig: {
