@@ -1,11 +1,13 @@
 {
   "type": "module",
   "devDependencies": {
-    "@types/node": "^22.15.2",
+    "@types/node": "^22.17.2",
     "katex": "^0.16.22",
     "markdown-it-mathjax3": "^4.3.2",
-    "vitepress": "^1.6.3",
-    "vitepress-sidebar": "^1.31.1"
+    "sass": "^1.90.0",
+    "sass-loader": "^16.0.5",
+    "vitepress": "^1.6.4",
+    "vitepress-sidebar": "^1.33.0"
   },
   "scripts": {
     "docs:dev": "vitepress dev",
@@ -13,6 +15,10 @@
     "docs:preview": "vitepress preview"
   },
   "dependencies": {
-    "vitepress-plugin-legend": "^1.0.7"
+    "@mdi/font": "^7.4.47",
+    "vitepress-plugin-legend": "^1.1.0",
+    "vue": "^3.5.18",
+    "vue-router": "^4.5.1",
+    "vuetify": "^3.9.5"
   }
 }
